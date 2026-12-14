@@ -1,0 +1,36 @@
+# Core runtime dependencies for the TRACE-KG pipeline.
+# Versions are those used for the paper's experiments (Python 3.12). You can usually
+# relax the pins; they are exact here for reproducibility. Install with:
+#     pip install -r requirements.txt
+#     python -m spacy download en_core_web_sm
+
+# --- LLM / prompting ---
+dspy>=2.5
+openai==1.102.0
+
+# --- embeddings & models ---
+torch>=2.2            # install the build matching your platform/CUDA; see https://pytorch.org
+transformers==4.56.0
+tokenizers==0.22.0
+sentence-transformers==5.1.0
+accelerate==1.10.1
+safetensors==0.6.2
+huggingface-hub==0.34.4
+
+# --- clustering / vector search / ML ---
+faiss-cpu==1.12.0
+hdbscan==0.8.40
+umap-learn==0.5.9.post2
+scikit-learn==1.7.1
+numpy==2.2.6
+scipy==1.13.1
+
+# --- NLP (sentence segmentation) ---
+spacy==3.8.7
+# NOTE: also run `python -m spacy download en_core_web_sm` (the pipeline requires this model).
+
+# --- document parsing ---
+pymupdf==1.26.1
+
+# --- utilities ---
+tqdm==4.67.1

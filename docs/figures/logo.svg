@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1261 765" width="1261" height="765" font-family="Arial, 'Helvetica Neue', Helvetica, sans-serif">
+<polygon points="44.7,44.7 118.7,44.7 44.7,118.7" fill="#92278F"/>
+<polygon points="118.7,44.7 118.7,118.7 44.7,118.7" fill="#8DC63F"/>
+<rect x="44.7" y="130.7" width="74.0" height="74.0" rx="13.8" fill="#27AAE1"/>
+<rect x="130.7" y="44.7" width="74.0" height="74.0" rx="13.8" fill="#EC008C"/>
+<rect x="130.7" y="130.7" width="74.0" height="74.0" rx="13.8" fill="#92278F"/>
+<rect x="216.7" y="44.7" width="74.0" height="74.0" rx="13.8" fill="#27AAE1"/>
+<rect x="216.7" y="130.7" width="74.0" height="74.0" rx="13.8" fill="#D4145A"/>
+<rect x="302.7" y="44.7" width="74.0" height="74.0" rx="13.8" fill="#39B54A"/>
+<polygon points="302.7,130.7 376.7,130.7 302.7,204.7" fill="#FFC20E"/>
+<polygon points="376.7,130.7 376.7,204.7 302.7,204.7" fill="#00A79D"/>
+<rect x="388.7" y="44.7" width="74.0" height="74.0" rx="13.8" fill="#27AAE1"/>
+<rect x="388.7" y="130.7" width="74.0" height="74.0" rx="13.8" fill="#EC008C"/>
+<polygon points="474.7,44.7 548.7,44.7 474.7,118.7" fill="#D4145A"/>
+<polygon points="548.7,44.7 548.7,118.7 474.7,118.7" fill="#8DC63F"/>
+<rect x="474.7" y="130.7" width="74.0" height="74.0" rx="13.8" fill="#8DC63F"/>
+<polygon points="560.7,44.7 634.7,44.7 560.7,118.7" fill="#FFC20E"/>
+<polygon points="634.7,44.7 634.7,118.7 560.7,118.7" fill="#1C75BC"/>
+<rect x="560.7" y="130.7" width="74.0" height="74.0" rx="13.8" fill="#F7941E"/>
+<polygon points="646.7,44.7 720.7,44.7 646.7,118.7" fill="#EC008C"/>
+<polygon points="720.7,44.7 720.7,118.7 646.7,118.7" fill="#39B54A"/>
+<rect x="646.7" y="130.7" width="74.0" height="74.0" rx="13.8" fill="#1C75BC"/>
+<rect x="732.7" y="44.7" width="74.0" height="74.0" rx="13.8" fill="#FFC20E"/>
+<rect x="732.7" y="130.7" width="74.0" height="74.0" rx="13.8" fill="#F7941E"/>
+<rect x="818.7" y="44.7" width="74.0" height="74.0" rx="13.8" fill="#27AAE1"/>
+<polygon points="818.7,130.7 892.7,130.7 818.7,204.7" fill="#E23B2E"/>
+<polygon points="892.7,130.7 892.7,204.7 818.7,204.7" fill="#EC008C"/>
+<rect x="388.7" y="216.7" width="74.0" height="74.0" rx="13.8" fill="#8DC63F"/>
+<rect x="474.7" y="216.7" width="74.0" height="74.0" rx="13.8" fill="#2E3192"/>
+<rect x="388.7" y="302.7" width="74.0" height="74.0" rx="13.8" fill="#92278F"/>
+<rect x="474.7" y="302.7" width="74.0" height="74.0" rx="13.8" fill="#D4145A"/>
+<polygon points="388.7,388.7 462.7,388.7 388.7,462.7" fill="#D4145A"/>
+<polygon points="462.7,388.7 462.7,462.7 388.7,462.7" fill="#92278F"/>
+<rect x="474.7" y="388.7" width="74.0" height="74.0" rx="13.8" fill="#FFC20E"/>
+<rect x="388.7" y="474.7" width="74.0" height="74.0" rx="13.8" fill="#27AAE1"/>
+<rect x="474.7" y="474.7" width="74.0" height="74.0" rx="13.8" fill="#E23B2E"/>
+<polygon points="388.7,560.7 462.7,560.7 388.7,634.7" fill="#EC008C"/>
+<polygon points="462.7,560.7 462.7,634.7 388.7,634.7" fill="#27AAE1"/>
+<rect x="474.7" y="560.7" width="74.0" height="74.0" rx="13.8" fill="#FFC20E"/>
+<rect x="388.7" y="646.7" width="74.0" height="74.0" rx="13.8" fill="#E23B2E"/>
+<rect x="474.7" y="646.7" width="74.0" height="74.0" rx="13.8" fill="#F7941E"/>
+<text x="554.7" y="355.0" font-size="189" font-weight="700" fill="#1A1A1A">RACE</text>
+<text x="554.7" y="682.0" font-size="419" font-weight="700" fill="#ED1C24">KG</text>
+</svg>

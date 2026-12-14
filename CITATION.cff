@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use TRACE-KG in your research, please cite the paper below."
+title: "TRACE-KG: Traceable Context-Enriched Knowledge Graph Generation with Induced Schemas"
+authors:
+  - family-names: Abolhasani
+    given-names: Mohammad Sadeq
+  - family-names: Ba
+    given-names: Yang
+  - family-names: He
+    given-names: Yixuan
+  - family-names: Pan
+    given-names: Rong
+repository-code: "https://github.com/mosadddeq01/TRACE-KG"
+license: MIT
+preferred-citation:
+  type: article
+  title: "Traceable Context-Enriched Knowledge Graph Generation with Induced Schemas"
+  authors:
+    - family-names: Abolhasani
+      given-names: Mohammad Sadeq
+    - family-names: Ba
+      given-names: Yang
+    - family-names: He
+      given-names: Yixuan
+    - family-names: Pan
+      given-names: Rong
+  year: 2026
+  journal: "arXiv preprint arXiv:2604.03496"
+  url: "https://arxiv.org/abs/2604.03496"

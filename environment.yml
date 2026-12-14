@@ -1,0 +1,42 @@
+name: tracekg
+# Conda environment for TRACE-KG (Python 3.12). Cross-platform: unlike the original
+# KGrowth_Env.yml this drops Linux-pinned hashed build strings and the unrelated tooling
+# clutter, and adds `dspy` (a real runtime dependency that was missing).
+#
+#   conda env create -f environment.yml
+#   conda activate tracekg
+#   python -m spacy download en_core_web_sm
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.12
+  - pip
+  - pip:
+      - dspy>=2.5
+      - openai==1.102.0
+      - torch>=2.2
+      - transformers==4.56.0
+      - tokenizers==0.22.0
+      - sentence-transformers==5.1.0
+      - accelerate==1.10.1
+      - safetensors==0.6.2
+      - huggingface-hub==0.34.4
+      - faiss-cpu==1.12.0
+      - hdbscan==0.8.40
+      - umap-learn==0.5.9.post2
+      - scikit-learn==1.7.1
+      - numpy==2.2.6
+      - scipy==1.13.1
+      - spacy==3.8.7
+      - pymupdf==1.26.1
+      - tqdm==4.67.1
+      # --- optional: reproduce experiments/ (baselines, metrics, plots) ---
+      # - networkx
+      # - pandas
+      # - matplotlib
+      # - requests
+      # - gudhi
+      # - ripser
+      # - persim
+      # - vendi-score
